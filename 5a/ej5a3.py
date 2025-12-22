@@ -56,9 +56,16 @@ Exemple:
 
 # Corret and overwrite class SafeWalletCredentials here 
 class SafeWalletCredentials:
-    pass
-
-
+    def __init__(self, password=0):
+        self._password = password
+    
+    def get_password(self):
+        return self._password
+    
+    # Setter con validación
+    def set_password(self, password):
+        self._password = password
+        
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
 

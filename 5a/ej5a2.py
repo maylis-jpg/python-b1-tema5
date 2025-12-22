@@ -72,24 +72,28 @@ from abc import ABC, abstractmethod
 
 # Corret and overwrite class Animal here 
 class Animal(ABC):
-    pass
+    @abstractmethod
+    def make_sound(self):
+        pass
 
 # Corret and overwrite class Dog(Animal) here
-class Dog():
-    pass
+class Dog(Animal):
+    def make_sound(self):
+        return("Woof")
 
 
 # Corret and overwrite class class Cat(Animal) here
 class Cat():
-    pass
+    def make_sound(self):
+        return("Meow")
 
 # Corret and overwrite class Duck(Animal) here
 class Duck():
-    pass
+    def make_sound(self):
+        return("Quack")
 
 # Create a list of animals here
-animals = []
-# Print animals sounds
+animals = [Dog(), Cat(), Duck()]
 for animal in animals:
-    # Write your code here
-    pass
+    print(f'{animal.make_sound()}')
+
